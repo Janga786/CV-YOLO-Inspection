@@ -94,7 +94,6 @@ Several scripts contain absolute paths from my original machine (for example `/h
 Smoke-test the generator (renders a few images to check model placement, textures and labels):
 
 ```bash
-cd YOLO_2
 python3 generate_dataset.py
 ```
 
