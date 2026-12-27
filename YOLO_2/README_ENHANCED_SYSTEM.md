@@ -1,5 +1,7 @@
 # Enhanced Synthetic Data Generation System
 
+**Correction, December 2026: the label boxes are wrong, so do not rely on the label and quality checks described on this page.** See [Limits](../README.md#limits) in the main README.
+
 ## Overview
 
 This system generates synthetic training data for YOLO object detection, set up for Coca-Cola can defect detection: PBR materials, randomized lighting and camera, simulated defects, and automatic label and quality checks. It produces training data only; no detector trained on it is evaluated in this repository.
